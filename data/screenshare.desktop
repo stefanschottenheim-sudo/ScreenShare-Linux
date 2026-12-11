@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Bildschirm teilen
+GenericName=Kabellos projizieren
+Comment=Bildschirm per WLAN an AirServer, Fernseher oder Beamer senden (AirPlay, Google Cast, Miracast, DLNA)
+Exec=screenshare
+Icon=screenshare
+Terminal=false
+Categories=Utility;AudioVideo;Network;
+Keywords=miracast;airplay;chromecast;cast;dlna;beamer;projizieren;screen;mirror;spiegeln;
+StartupNotify=true
+StartupWMClass=screenshare
